@@ -1,0 +1,219 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>A Beautiful Beginning | Sara Mehar</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="responsive.css">
+    <link rel="stylesheet" href="animations.css">
+
+    <style>
+        .thoughts-section {
+            width: 100%;
+            margin-top: 35px;
+            padding: 25px;
+            border: 1px solid rgba(255, 100, 140, 0.3);
+            border-radius: 20px;
+            background: rgba(255, 220, 230, 0.12);
+            text-align: left;
+        }
+
+        .thoughts-section h2 {
+            text-align: center;
+            margin-bottom: 12px;
+        }
+
+        .thoughts-section p {
+            text-align: center;
+        }
+
+        .thoughts-section textarea {
+            width: 100%;
+            min-height: 140px;
+            margin-top: 15px;
+            padding: 16px;
+            resize: vertical;
+            border: 1px solid #e7a0b5;
+            border-radius: 14px;
+            outline: none;
+            background: rgba(255,255,255,0.85);
+            color: #542333;
+            font-family: inherit;
+            font-size: 16px;
+        }
+
+        .thoughts-section textarea:focus {
+            border-color: #d64d7c;
+            box-shadow: 0 0 12px rgba(214,77,124,0.2);
+        }
+
+        .thoughts-submit {
+            display: block;
+            width: 100%;
+            margin-top: 15px;
+            padding: 14px;
+            border: none;
+            border-radius: 30px;
+            background: linear-gradient(135deg, #e65c88, #bd315f);
+            color: white;
+            font-size: 16px;
+            font-weight: bold;
+            cursor: pointer;
+            transition: 0.3s;
+        }
+
+        .thoughts-submit:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 18px rgba(189,49,95,0.25);
+        }
+
+        .thoughts-status {
+            margin-top: 12px;
+            text-align: center;
+            font-size: 14px;
+        }
+
+        @media(max-width: 600px) {
+            .thoughts-section {
+                padding: 18px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+<main class="website-container">
+
+    <section class="screen active">
+        <div class="glass-card content-card result-card">
+
+            <span class="page-number">06 — A BEAUTIFUL BEGINNING</span>
+
+            <div class="celebration-icon">♡</div>
+
+            <div class="language-block">
+
+                <span class="language-label">ENGLISH</span>
+
+                <h1>Thank You, Sara!</h1>
+
+                <h2>A New Chapter Begins</h2>
+
+                <p>
+                    Your answer means a lot.
+                    Thank you for taking the time
+                    to read everything and share
+                    your decision.
+                </p>
+
+                <p>
+                    I hope this new chapter brings
+                    us happiness, understanding,
+                    respect, and countless beautiful
+                    memories.
+                </p>
+
+                <p>
+                    May we always choose kindness,
+                    honesty, patience, and respect
+                    for one another.
+                </p>
+
+                <h2>Here's to a Beautiful Future! ♡</h2>
+
+            </div>
+
+            <div class="language-block roman-section">
+
+                <span class="language-label">ROMAN ENGLISH</span>
+
+                <h2>Aik Khoobsurat Nayi Shuruaat</h2>
+
+                <p>
+                    Tumhara jawab mere liye bohat
+                    maayne rakhta hai.
+                    Har cheez parhne aur apna faisla
+                    share karne ke liye thank you.
+                </p>
+
+                <p>
+                    Umeed hai ye naya chapter
+                    hamare liye khushiyan,
+                    understanding, respect aur
+                    bohat si khoobsurat yaadein lekar aaye.
+                </p>
+
+                <p>
+                    Hum hamesha aik doosre ke saath
+                    kindness, honesty, patience
+                    aur respect se pesh aayen.
+                </p>
+
+                <h2>Aik Khoobsurat Future Ke Naam! ♡</h2>
+
+            </div>
+
+            <!-- SARA'S MESSAGE BOX -->
+
+            <div class="thoughts-section">
+
+                <h2>♡ Share Your Thoughts ♡</h2>
+
+                <p>
+                    Sara, is beautiful moment ke baare mein
+                    tumhare khayalat kya hain?
+                    Jo dil mein ho, likh sakti ho.
+                </p>
+
+                <textarea
+                    id="acceptedMessage"
+                    maxlength="2000"
+                    placeholder="Write your thoughts here..."
+                ></textarea>
+
+                <button
+                    type="button"
+                    class="thoughts-submit"
+                    onclick="submitAcceptedMessage()"
+                >
+                    Submit Message ♡
+                </button>
+
+                <p id="acceptedStatus" class="thoughts-status"></p>
+
+            </div>
+
+            <p class="small-note">
+                Made with sincerity and care.
+            </p>
+
+        </div>
+    </section>
+
+</main>
+
+<script src="script.js"></script>
+<script src="proposal.js"></script>
+
+<script>
+    function submitAcceptedMessage() {
+        const message = document.getElementById("acceptedMessage").value.trim();
+        const status = document.getElementById("acceptedStatus");
+
+        if (!message) {
+            status.textContent = "Please write your thoughts first.";
+            return;
+        }
+
+        status.textContent =
+            "Message box ready! Database connection will be added next.";
+
+    }
+</script>
+
+</body>
+</html>

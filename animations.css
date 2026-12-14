@@ -1,0 +1,272 @@
+
+/* =========================================
+   LOVE WEBSITE — ROMANTIC ANIMATIONS
+========================================= */
+
+/* PAGE ENTRANCE */
+
+.screen.active {
+    animation: romanticEntrance 1s ease both;
+}
+
+@keyframes romanticEntrance {
+    from {
+        opacity: 0;
+        transform: translateY(35px) scale(0.98);
+        filter: blur(5px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0) scale(1);
+        filter: blur(0);
+    }
+}
+
+/* FLOATING HEARTS */
+
+#floating-hearts {
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    overflow: hidden;
+    pointer-events: none;
+    z-index: 0;
+}
+
+#floating-hearts span {
+    position: absolute;
+    bottom: -60px;
+    display: block;
+    color: #ff4168;
+    opacity: 0;
+    text-shadow: 0 0 12px rgba(255, 45, 95, 0.65);
+    animation: floatingHeart linear infinite;
+    will-change: transform, opacity;
+}
+
+@keyframes floatingHeart {
+    0% {
+        transform: translateY(0) rotate(0deg) scale(0.7);
+        opacity: 0;
+    }
+
+    12% {
+        opacity: 0.65;
+    }
+
+    75% {
+        opacity: 0.45;
+    }
+
+    100% {
+        transform: translateY(-115vh) rotate(360deg) scale(1.3);
+        opacity: 0;
+    }
+}
+
+/* HEART GLOW */
+
+.proposal-heart,
+.celebration-icon {
+    animation: romanticHeartbeat 1.8s ease-in-out infinite;
+}
+
+@keyframes romanticHeartbeat {
+    0%, 100% {
+        transform: scale(1);
+        filter: drop-shadow(0 0 5px #ff4168);
+    }
+
+    50% {
+        transform: scale(1.13);
+        filter: drop-shadow(0 0 18px #ff4168);
+    }
+}
+
+/* SOFT SAD HEART */
+
+.sad-icon {
+    animation: sadHeartbeat 3s ease-in-out infinite;
+}
+
+@keyframes sadHeartbeat {
+    0%, 100% {
+        transform: scale(1);
+        opacity: 0.65;
+    }
+
+    50% {
+        transform: scale(1.08);
+        opacity: 1;
+    }
+}
+
+/* CARD GLOW */
+
+.glass-card {
+    animation: cardGlow 5s ease-in-out infinite;
+}
+
+@keyframes cardGlow {
+    0%, 100% {
+        box-shadow:
+            0 20px 60px rgba(0, 0, 0, 0.35),
+            0 0 15px rgba(230, 57, 91, 0.06);
+    }
+
+    50% {
+        box-shadow:
+            0 20px 60px rgba(0, 0, 0, 0.35),
+            0 0 32px rgba(230, 57, 91, 0.18);
+    }
+}
+
+/* BUTTON SHINE */
+
+.primary-btn,
+.accept-btn {
+    overflow: hidden;
+}
+
+.primary-btn::before,
+.accept-btn::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -120%;
+    width: 65%;
+    height: 100%;
+    transform: skewX(-25deg);
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255, 255, 255, 0.3),
+        transparent
+    );
+    transition: left 0.7s ease;
+}
+
+.primary-btn:hover::before,
+.accept-btn:hover::before {
+    left: 150%;
+}
+
+/* ROMANTIC TEXT */
+
+.language-block h2 {
+    animation: textAppear 1s ease both;
+}
+
+@keyframes textAppear {
+    from {
+        opacity: 0;
+        transform: translateY(12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* PROMISE CARDS */
+
+.promise-list p {
+    animation: promiseAppear 0.7s ease both;
+}
+
+.promise-list p:nth-child(2) {
+    animation-delay: 0.05s;
+}
+
+.promise-list p:nth-child(3) {
+    animation-delay: 0.10s;
+}
+
+.promise-list p:nth-child(4) {
+    animation-delay: 0.15s;
+}
+
+.promise-list p:nth-child(5) {
+    animation-delay: 0.20s;
+}
+
+@keyframes promiseAppear {
+    from {
+        opacity: 0;
+        transform: translateX(-12px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+/* ACCEPTED PAGE — CELEBRATION BACKGROUND */
+
+.result-card:has(.celebration-icon) {
+    animation: celebrationGlow 3s ease-in-out infinite;
+}
+
+@keyframes celebrationGlow {
+    0%, 100% {
+        border-color: rgba(244, 166, 186, 0.25);
+    }
+
+    50% {
+        border-color: rgba(255, 75, 120, 0.8);
+    }
+}
+
+/* DECLINED PAGE — SOFT ATMOSPHERE */
+
+.result-card:has(.sad-icon) {
+    animation: gentleSadness 5s ease-in-out infinite;
+}
+
+@keyframes gentleSadness {
+    0%, 100% {
+        border-color: rgba(180, 110, 140, 0.2);
+    }
+
+    50% {
+        border-color: rgba(180, 110, 140, 0.45);
+    }
+}
+
+/* MOBILE ANIMATION PERFORMANCE */
+
+@media (max-width: 768px) {
+
+    #floating-hearts span {
+        text-shadow: 0 0 7px rgba(255, 45, 95, 0.5);
+    }
+
+    .glass-card {
+        animation-duration: 7s;
+    }
+
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .screen.active,
+    .glass-card,
+    .proposal-heart,
+    .celebration-icon,
+    .sad-icon,
+    .promise-list p {
+        animation: none !important;
+    }
+
+    .primary-btn,
+    .secondary-btn {
+        transition: none !important;
+    }
+
+}

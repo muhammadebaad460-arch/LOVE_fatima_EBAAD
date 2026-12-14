@@ -1,0 +1,233 @@
+
+/* =========================================
+   LOVE WEBSITE — RESPONSIVE DESIGN
+========================================= */
+
+/* TABLETS */
+
+@media (max-width: 1024px) {
+
+    .website-container {
+        padding: 40px 20px;
+    }
+
+    .screen {
+        max-width: 850px;
+    }
+
+    .glass-card {
+        padding: 45px 35px;
+    }
+
+    h1 {
+        font-size: 65px;
+    }
+
+    h2 {
+        font-size: 42px;
+    }
+
+}
+
+/* MOBILE DEVICES */
+
+@media (max-width: 768px) {
+
+    body {
+        background-attachment: scroll;
+    }
+
+    .website-container {
+        width: 100%;
+        min-height: 100vh;
+        padding: 20px 12px;
+    }
+
+    .screen {
+        width: 100%;
+    }
+
+    .glass-card {
+        width: 100%;
+        padding: 32px 18px;
+        border-radius: 22px;
+    }
+
+    .content-card {
+        text-align: center;
+    }
+
+    .page-number {
+        margin-bottom: 20px;
+        font-size: 9px;
+        letter-spacing: 2px;
+    }
+
+    h1 {
+        font-size: clamp(42px, 11vw, 56px);
+        line-height: 1.2;
+    }
+
+    h2 {
+        font-size: clamp(29px, 8vw, 37px);
+    }
+
+    .proposal-heart,
+    .celebration-icon,
+    .sad-icon {
+        margin-bottom: 18px;
+        font-size: 48px;
+    }
+
+    .language-block {
+        margin: 20px 0;
+        padding: 20px 14px;
+        border-radius: 17px;
+    }
+
+    .language-label {
+        font-size: 9px;
+        letter-spacing: 2.5px;
+    }
+
+    .language-block p {
+        font-size: 19px;
+        line-height: 1.7;
+    }
+
+    .promise-list {
+        gap: 10px;
+    }
+
+    .promise-list p {
+        padding: 13px 12px;
+        font-size: 17px;
+        line-height: 1.6;
+    }
+
+    .proposal-buttons {
+        width: 100%;
+        flex-direction: column;
+        gap: 12px;
+        margin-top: 28px;
+    }
+
+    .primary-btn,
+    .secondary-btn,
+    .accept-btn,
+    .reject-btn {
+        width: 100%;
+        max-width: 340px;
+        min-height: 52px;
+        padding: 14px 18px;
+        font-size: 11px;
+    }
+
+    .small-note {
+        font-size: 16px;
+    }
+
+}
+
+/* SMALL MOBILE */
+
+@media (max-width: 480px) {
+
+    .website-container {
+        padding: 14px 9px;
+    }
+
+    .glass-card {
+        padding: 28px 14px;
+        border-radius: 19px;
+    }
+
+    h1 {
+        font-size: 43px;
+    }
+
+    h2 {
+        font-size: 31px;
+    }
+
+    .language-block {
+        padding: 18px 12px;
+    }
+
+    .language-block p {
+        font-size: 18px;
+        line-height: 1.65;
+    }
+
+    .promise-list p {
+        font-size: 16px;
+    }
+
+    .proposal-buttons {
+        gap: 10px;
+    }
+
+    .primary-btn,
+    .secondary-btn,
+    .accept-btn,
+    .reject-btn {
+        max-width: 100%;
+        font-size: 10px;
+        letter-spacing: 1px;
+    }
+
+    .glass-card::after {
+        right: 10px;
+        bottom: 5px;
+        font-size: 75px;
+    }
+
+}
+
+/* EXTRA SMALL DEVICES */
+
+@media (max-width: 350px) {
+
+    .glass-card {
+        padding: 23px 11px;
+    }
+
+    h1 {
+        font-size: 38px;
+    }
+
+    h2 {
+        font-size: 27px;
+    }
+
+    .language-block p {
+        font-size: 16px;
+    }
+
+    .proposal-heart,
+    .celebration-icon,
+    .sad-icon {
+        font-size: 42px;
+    }
+
+}
+
+/* LANDSCAPE MOBILE */
+
+@media (max-height: 500px) and (orientation: landscape) {
+
+    .website-container {
+        padding-top: 15px;
+        padding-bottom: 15px;
+    }
+
+    .glass-card {
+        padding: 25px;
+    }
+
+    .proposal-heart {
+        font-size: 38px;
+        margin-bottom: 10px;
+    }
+
+}
